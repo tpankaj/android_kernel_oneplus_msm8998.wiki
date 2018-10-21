@@ -12,6 +12,6 @@ cp boot.img [path to AIK]
 cd [path to AIK]
 sudo ./unpackimg.sh boot.img
 sudo cp [path to kernel binary]/Image.gz-dtb split-img/boot.img-zImage
-sudo ./repackimg.sh
+sudo ./repackimg.sh --original
 fastboot flash boot image-new.img
 ```
